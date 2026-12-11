@@ -1,0 +1,39 @@
+{
+  "classes_feuillaison": [
+    "0",
+    "B7",
+    "B11",
+    "B15"
+  ],
+  "classes_floraison": [
+    "1",
+    "B61",
+    "B65",
+    "B69"
+  ],
+  "noms_stades": {
+    "0": "Avant feuillaison (repos)",
+    "B7": "Repos végétatif",
+    "B11": "Gonflement des bourgeons",
+    "B15": "Pointe verte",
+    "1": "Avant floraison",
+    "B61": "Début floraison",
+    "B65": "Pleine floraison",
+    "B69": "Fin floraison"
+  },
+  "img_size_cnn": {
+    "w": 86,
+    "h": 66
+  },
+  "n_channels": 4,
+  "modeles_disponibles": {
+    "svm_avec_temp_tuned": true,
+    "svm_avec_temp_full": true,
+    "svm_sans_temp_tuned": true,
+    "svm_sans_temp_full": true,
+    "efficientnet": true,
+    "efficientnet_date": true
+  },
+  "modele_defaut_ml": "svm_sans_temp_tuned",
+  "modele_defaut_dl": "efficientnet"
+}

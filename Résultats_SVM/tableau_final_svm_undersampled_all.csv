@@ -1,0 +1,7 @@
+Modèle,BA CV,F1 CV,BA Test 2024,F1 Test 2024
+SVM Feuillaison (base),0.794 ± 0.013,0.770 ± 0.012,0.646,0.582
+SVM Feuillaison (full),0.822 ± 0.010,0.798 ± 0.011,0.719,0.659
+SVM Feuillaison (tuned),0.853 ± 0.013,0.842 ± 0.014,0.665,0.641
+SVM Floraison (base),0.669 ± 0.055,0.668 ± 0.051,0.592,0.596
+SVM Floraison (full),0.738 ± 0.053,0.741 ± 0.060,0.657,0.647
+SVM Floraison (tuned),0.765 ± 0.050,0.767 ± 0.046,0.678,0.670
